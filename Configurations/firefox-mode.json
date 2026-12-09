@@ -1,0 +1,16 @@
+{
+  "ToolMode": "Firefox",
+  "PrimaryBrowser": "Firefox",
+  "ToolName": "Firefox Migration Tool",
+  "ToolDescription": "Cross-Platform Firefox Migration Specialist",
+  "SupportedBrowsers": ["Firefox"],
+  "ShowAllBrowsers": false,
+  "DefaultTargetPlatform": "Linux",
+  "Branding": {
+    "PrimaryColor": "Orange1",
+    "AccentColor": "Yellow",
+    "BrowserEmoji": "🦊",
+    "WelcomeTitle": "Firefox Migration Tool",
+    "WelcomeSubtitle": "Cross-Platform Firefox Specialist"
+  }
+}

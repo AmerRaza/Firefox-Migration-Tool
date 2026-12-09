@@ -1,0 +1,16 @@
+{
+  "ToolMode": "Universal",
+  "PrimaryBrowser": "Firefox",
+  "ToolName": "Browser Migration Tool",
+  "ToolDescription": "Universal Cross-Platform Browser Migration",
+  "SupportedBrowsers": ["Firefox", "Chrome", "Edge", "Safari"],
+  "ShowAllBrowsers": true,
+  "DefaultTargetPlatform": "Linux",
+  "Branding": {
+    "PrimaryColor": "Blue",
+    "AccentColor": "Yellow",
+    "BrowserEmoji": "🌍",
+    "WelcomeTitle": "Browser Migration Tool",
+    "WelcomeSubtitle": "Universal Cross-Platform Edition"
+  }
+}

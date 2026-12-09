@@ -1,0 +1,32 @@
+{
+  "ToolMode": "Firefox",
+  "PrimaryBrowser": "Firefox",
+  "ToolName": "Firefox Migration Tool",
+  "ToolDescription": "Professional Firefox Profile Migration & Cross-Platform Transfer",
+  "SupportedBrowsers": ["Firefox"],
+  "ShowAllBrowsers": false,
+  "DefaultTargetPlatform": "Linux",
+  "Branding": {
+    "PrimaryColor": "orange1",
+    "AccentColor": "blue",
+    "BrowserEmoji": "🦊",
+    "WelcomeTitle": "Firefox Migration Tool",
+    "WelcomeSubtitle": "Professional Firefox Profile Migration CLI",
+    "CompanyName": "Firefox Migration Solutions",
+    "ProductTagline": "Seamless Firefox Profile Migration Across Platforms",
+    "SupportedFeatures": [
+      "Cross-Platform Firefox Migration",
+      "Profile Backup & Restore",
+      "Extension Compatibility Check",
+      "Secure Data Transfer",
+      "Automated Profile Setup"
+    ]
+  },
+  "FirefoxSpecific": {
+    "DefaultProfileName": "default-release",
+    "SupportedVersions": ["ESR", "Release", "Beta", "Nightly"],
+    "PreferredDataTypes": ["bookmarks", "passwords", "history", "extensions", "preferences"],
+    "CrossPlatformOptimizations": true,
+    "AutoDetectProfiles": true
+  }
+}

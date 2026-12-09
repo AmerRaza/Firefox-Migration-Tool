@@ -1,0 +1,16 @@
+{
+  "ToolMode": "Chrome",
+  "PrimaryBrowser": "Chrome",
+  "ToolName": "Chrome Migration Tool",
+  "ToolDescription": "Cross-Platform Chrome Migration Specialist",
+  "SupportedBrowsers": ["Chrome", "Chromium"],
+  "ShowAllBrowsers": false,
+  "DefaultTargetPlatform": "Linux",
+  "Branding": {
+    "PrimaryColor": "Green",
+    "AccentColor": "Blue",
+    "BrowserEmoji": "🟢",
+    "WelcomeTitle": "Chrome Migration Tool",
+    "WelcomeSubtitle": "Cross-Platform Chrome Specialist"
+  }
+}

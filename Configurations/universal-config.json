@@ -1,0 +1,25 @@
+{
+  "ToolMode": "Universal",
+  "PrimaryBrowser": "Firefox",
+  "ToolName": "Browser Migration Tool",
+  "ToolDescription": "Multi-Browser Profile Migration & Cross-Platform Transfer",
+  "SupportedBrowsers": ["Firefox", "Chrome", "Edge", "Safari"],
+  "ShowAllBrowsers": true,
+  "DefaultTargetPlatform": "Linux",
+  "Branding": {
+    "PrimaryColor": "blue",
+    "AccentColor": "green",
+    "BrowserEmoji": "🌍",
+    "WelcomeTitle": "Browser Migration Tool",
+    "WelcomeSubtitle": "Universal Browser Migration CLI",
+    "CompanyName": "Browser Migration Solutions",
+    "ProductTagline": "Universal Browser Profile Migration",
+    "SupportedFeatures": [
+      "Multi-Browser Support",
+      "Cross-Platform Migration",
+      "Universal Profile Backup",
+      "Browser-Agnostic Transfer",
+      "Comprehensive Data Migration"
+    ]
+  }
+}
